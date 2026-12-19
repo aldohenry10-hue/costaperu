@@ -1,5 +1,7 @@
 # CostaPerú | Atlas de El Niño costero
 
+[Abrir CostaPerú en Streamlit](https://costaperu.streamlit.app/) · [Ir al dashboard ejecutivo](https://costaperu.streamlit.app/resumen)
+
 Proyecto aplicativo del grupo 2, Lenguaje de Ciencia de Datos II, Cibertec.
 El tablero compara la lluvia acumulada y la temperatura media entre años para cuatro puntos del Perú. La serie histórica abarca 1991 a 2024. Una fila corresponde a una ciudad y una fecha en hora de Lima.
 
@@ -15,7 +17,7 @@ En Linux y macOS usa .venv/bin/python en lugar de .\.venv\Scripts\python.exe. En
 
 ## Un recorrido por las ocho páginas
 
-1. En Inicio selecciona Abrir dashboard. La opción Equipo y metodología identifica a los integrantes y las fuentes.
+1. En Inicio selecciona Abrir dashboard. La opción Equipo y metodología indica el grupo, las fuentes y el alcance del análisis.
 2. En Dashboard ejecutivo deja marzo de 2023 con las cuatro ciudades y los 31 días. Las tarjetas muestran Chiclayo. En Comparar con, cambia Media 1991–2020 por 2017. La lluvia acumulada baja un 30,2 % y el máximo diario aumenta un 32,0 %. Filtros permite cambiar los días, el umbral y las ciudades.
 3. El Mapa interactivo muestra las cuatro ubicaciones. Puedes cambiar entre lluvia y temperatura. Si no se cargan los recursos del mapa, despliega la tabla de coordenadas.
 4. Temperaturas muestra series diarias y la evolución de la ciudad destacada durante 34 años.

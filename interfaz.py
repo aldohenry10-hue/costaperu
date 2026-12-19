@@ -32,7 +32,7 @@ def menu(paginas, activa):
                 st.html(f'<div class="grupo">{encabezado}</div>')
             with st.container(key='elegida' if clave==activa else 'nav_'+clave):
                 st.page_link(pagina,width='stretch')
-        st.html("""<div class="credito"><img alt="Cibertec" src="/app/static/cibertec.png">
+        st.html("""<div class="credito"><img alt="Cibertec" src="./app/static/cibertec.png">
         Lenguaje de Ciencia de Datos II<br>Grupo 2</div>""")
 
 def titulo(grupo, nombre, leyenda='1991–2024'):
